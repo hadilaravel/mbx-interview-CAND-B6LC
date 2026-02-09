@@ -1,0 +1,8 @@
+{
+    "User": true,
+    "Product": true,
+    "Order": true,
+    "OrderItem": true,
+    "Auth": true,
+    "Telegram": true
+}
